@@ -29,7 +29,7 @@ public class MainActivity extends AppCompatActivity {
         Button btnNotices = findViewById(R.id.btn_notices);
 
         btnHome.setOnClickListener(v -> {
-            Toast.makeText(this, "You are already at Home", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, getString(R.string.already_home_toast), Toast.LENGTH_SHORT).show();
         });
 
         btnTimeTable.setOnClickListener(v -> {

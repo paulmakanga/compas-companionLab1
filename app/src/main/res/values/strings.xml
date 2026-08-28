@@ -1,3 +1,35 @@
 <resources>
     <string name="app_name">Makanga Paul_20243498</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_home">Welcome Home</string>
+    <string name="home_label">Home</string>
+    <string name="time_table_label">Time Table</string>
+    <string name="notices_label">Notices</string>
+    <string name="already_home_toast">You are already at Home</string>
+
+    <!-- Time Table Screen -->
+    <string name="time_table_title">Time Table</string>
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="mon_schedule">07:00-09:00 BIT 3420\n09:00-11:00 BIT3460\n11:00-14:00 BIT3410</string>
+    <string name="tue_schedule">07:00-08:00 BBS3300\n08:00-10:00 BIT3450\n11:00 BIT3470</string>
+    <string name="wed_schedule">08:00-10:00 BIT4310\n10:00-12:00 BIT3450\n13:00-15:00 BIT3460</string>
+    <string name="back_to_home">Back to Home</string>
+
+    <!-- Notices Screen -->
+    <string name="notices_title">Notices</string>
+    <string name="date_sep_04">04 September</string>
+    <string name="notice_sep_04">Opening staff meeting with the headteacher</string>
+    <string name="date_sep_07">07 September</string>
+    <string name="notice_sep_07">Opening schools</string>
+    <string name="date_sep_11">11 September</string>
+    <string name="notice_sep_11">Opening assembly</string>
+    <string name="date_oct_05">05 October</string>
+    <string name="notice_oct_05">Teachers day</string>
+    <string name="date_oct_18">18 October</string>
+    <string name="notice_oct_18">Prayers day</string>
+    <string name="date_oct_24">24 October</string>
+    <string name="notice_oct_24">Independence day</string>
 </resources>
