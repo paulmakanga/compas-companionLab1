@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/light_grey">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notices"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Notice Item 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="04 September"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Opening staff meeting with the headteacher"
+            android:textSize="16sp"
+            android:textColor="@color/red"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Notice Item 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="07 September"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Opening schools"
+            android:textSize="16sp"
+            android:textColor="@color/red"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Notice Item 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11 September"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Opening assembly"
+            android:textSize="16sp"
+            android:textColor="@color/red"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Notice Item 4 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="05 October"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Teachers day"
+            android:textSize="16sp"
+            android:textColor="@color/red"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Notice Item 5 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18 October"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prayers day"
+            android:textSize="16sp"
+            android:textColor="@color/red"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Notice Item 6 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24 October"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Independence day"
+            android:textSize="16sp"
+            android:textColor="@color/red"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btn_back_notices"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back to Home"
+            android:layout_gravity="center"
+            android:backgroundTint="@color/navy_blue"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>
